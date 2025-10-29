@@ -1,10 +1,30 @@
-# Ignore Gradle and temporary build files
-gradle/
+# Gradle and build system
 .gradle/
+**/gradle-*/
+**/build/
 **/temp_gradle_setup2/
-*.zip
-*.jar
-build/
+**/.gradle/
+**/*.zip
+**/*.jar
+**/node_modules/
+**/out/
+**/dist/
+
+# Android
 android/.gradle/
 android/app/build/
-node_modules/
+*.iml
+.idea/
+.DS_Store
+local.properties
+
+# Capacitor / Ionic
+www/
+ios/
+android/capacitor-cordova-android-plugins/
+
+# Logs and system files
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
