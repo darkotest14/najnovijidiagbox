@@ -1,0 +1,10 @@
+# Ignore Gradle and temporary build files
+gradle/
+.gradle/
+**/temp_gradle_setup2/
+*.zip
+*.jar
+build/
+android/.gradle/
+android/app/build/
+node_modules/
