@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "com.example.diagboxclone.app-mergeDebugResources-28:/layout/activity_main.xml",
+        "source": "com.example.diagboxclone.app-main-31:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.diagboxclone.app-mergeDebugResources-28:/layout/activity_vehicle_selection.xml",
+        "source": "com.example.diagboxclone.app-main-31:/layout/activity_vehicle_selection.xml"
+    }
+]

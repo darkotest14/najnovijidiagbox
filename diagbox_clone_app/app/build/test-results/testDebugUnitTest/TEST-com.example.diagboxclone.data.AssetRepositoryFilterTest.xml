@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.diagboxclone.data.AssetRepositoryFilterTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2025-10-25T13:11:40.603Z" hostname="DESKTOP-2ASSRRE" time="0.001">
+  <properties/>
+  <testcase name="filtersByVehicleEngineAndYearRangesForPeugeot307Variants" classname="com.example.diagboxclone.data.AssetRepositoryFilterTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

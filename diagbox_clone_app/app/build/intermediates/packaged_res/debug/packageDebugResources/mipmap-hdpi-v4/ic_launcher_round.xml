@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    
+    <!-- Background circle -->
+    <path
+        android:fillColor="#2196F3"
+        android:pathData="M24,24m-24,0a24,24 0,1 1,48 0a24,24 0,1 1,-48 0" />
+    
+    <!-- Car icon -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M18.92,6.01C18.72,5.42 18.16,5 17.5,5h-5C11.67,5 11,5.67 11,6.5S11.67,8 12.5,8h4.6l1.41,7.11C18.78,16.17 19.6,17 20.61,17h6.78c1.01,0 1.83,-0.83 2.1,-1.89L31.4,8h4.6C36.67,8 37.33,7.33 37.33,6.5S36.67,5 36,5h-5c-0.66,0 -1.22,0.42 -1.42,1.01L28,8H20L18.92,6.01z"/>
+    
+    <!-- Wheels -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M16,32m-4,0a4,4 0,1 1,8 0a4,4 0,1 1,-8 0" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M32,32m-4,0a4,4 0,1 1,8 0a4,4 0,1 1,-8 0" />
+        
+    <!-- Car body -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M12,20h24c2,0 4,2 4,4v8c0,1 -1,2 -2,2h-2c0,-2 -2,-4 -4,-4s-4,2 -4,4h-8c0,-2 -2,-4 -4,-4s-4,2 -4,4h-2c-1,0 -2,-1 -2,-2v-8C8,22 10,20 12,20z"/>
+</vector>

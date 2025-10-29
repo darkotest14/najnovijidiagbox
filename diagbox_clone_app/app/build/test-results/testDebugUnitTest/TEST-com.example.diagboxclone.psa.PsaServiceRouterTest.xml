@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.diagboxclone.psa.PsaServiceRouterTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2025-10-25T13:11:40.609Z" hostname="DESKTOP-2ASSRRE" time="0.002">
+  <properties/>
+  <testcase name="encodeAndParseEchoPayloadForKwp" classname="com.example.diagboxclone.psa.PsaServiceRouterTest" time="0.002"/>
+  <testcase name="encodeAndParseEchoPayloadForUds" classname="com.example.diagboxclone.psa.PsaServiceRouterTest" time="0.0"/>
+  <testcase name="protocolMappingUsesKwpForCommonFunctions" classname="com.example.diagboxclone.psa.PsaServiceRouterTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

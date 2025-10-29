@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.diagboxclone.AssetEnrichmentValidationTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2025-10-25T13:11:40.547Z" hostname="DESKTOP-2ASSRRE" time="0.047">
+  <properties/>
+  <testcase name="validatePidEnrichmentFieldsPresenceAndTypes" classname="com.example.diagboxclone.AssetEnrichmentValidationTest" time="0.045"/>
+  <testcase name="validateDtcEnrichmentFieldsPresenceAndTypes" classname="com.example.diagboxclone.AssetEnrichmentValidationTest" time="0.001"/>
+  <system-out><![CDATA[PID enrichment counts -> units=0 formulas=0 scaling=0 minMax=0
+DTC enrichment counts -> system=0 severity=0
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

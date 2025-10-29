@@ -1,0 +1,112 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.example.diagboxclone"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="24"
+9        android:targetSdkVersion="33" />
+10
+11    <uses-permission android:name="android.permission.BLUETOOTH" />
+11-->C:\Users\darko\najnovijidiagbox\diagbox_clone_app\app\src\main\AndroidManifest.xml:5:5-68
+11-->C:\Users\darko\najnovijidiagbox\diagbox_clone_app\app\src\main\AndroidManifest.xml:5:22-65
+12    <uses-permission android:name="android.permission.BLUETOOTH_ADMIN" />
+12-->C:\Users\darko\najnovijidiagbox\diagbox_clone_app\app\src\main\AndroidManifest.xml:6:5-74
+12-->C:\Users\darko\najnovijidiagbox\diagbox_clone_app\app\src\main\AndroidManifest.xml:6:22-71
+13    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT" />
+13-->C:\Users\darko\najnovijidiagbox\diagbox_clone_app\app\src\main\AndroidManifest.xml:7:5-76
+13-->C:\Users\darko\najnovijidiagbox\diagbox_clone_app\app\src\main\AndroidManifest.xml:7:22-73
+14    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+14-->C:\Users\darko\najnovijidiagbox\diagbox_clone_app\app\src\main\AndroidManifest.xml:8:5-79
+14-->C:\Users\darko\najnovijidiagbox\diagbox_clone_app\app\src\main\AndroidManifest.xml:8:22-76
+15
+16    <uses-feature
+16-->C:\Users\darko\najnovijidiagbox\diagbox_clone_app\app\src\main\AndroidManifest.xml:9:5-87
+17        android:name="android.hardware.usb.host"
+17-->C:\Users\darko\najnovijidiagbox\diagbox_clone_app\app\src\main\AndroidManifest.xml:9:19-59
+18        android:required="false" />
+18-->C:\Users\darko\najnovijidiagbox\diagbox_clone_app\app\src\main\AndroidManifest.xml:9:60-84
+19
+20    <permission
+20-->[androidx.core:core:1.10.0] C:\Users\darko\.gradle\caches\8.13\transforms\d590e394f5f9dfd872df7aced964aa13\transformed\core-1.10.0\AndroidManifest.xml:22:5-24:47
+21        android:name="com.example.diagboxclone.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+21-->[androidx.core:core:1.10.0] C:\Users\darko\.gradle\caches\8.13\transforms\d590e394f5f9dfd872df7aced964aa13\transformed\core-1.10.0\AndroidManifest.xml:23:9-81
+22        android:protectionLevel="signature" />
+22-->[androidx.core:core:1.10.0] C:\Users\darko\.gradle\caches\8.13\transforms\d590e394f5f9dfd872df7aced964aa13\transformed\core-1.10.0\AndroidManifest.xml:24:9-44
+23
+24    <uses-permission android:name="com.example.diagboxclone.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+24-->[androidx.core:core:1.10.0] C:\Users\darko\.gradle\caches\8.13\transforms\d590e394f5f9dfd872df7aced964aa13\transformed\core-1.10.0\AndroidManifest.xml:26:5-97
+24-->[androidx.core:core:1.10.0] C:\Users\darko\.gradle\caches\8.13\transforms\d590e394f5f9dfd872df7aced964aa13\transformed\core-1.10.0\AndroidManifest.xml:26:22-94
+25
+26    <application
+26-->C:\Users\darko\najnovijidiagbox\diagbox_clone_app\app\src\main\AndroidManifest.xml:11:5-33:19
+27        android:allowBackup="true"
+27-->C:\Users\darko\najnovijidiagbox\diagbox_clone_app\app\src\main\AndroidManifest.xml:12:9-35
+28        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+28-->[androidx.core:core:1.10.0] C:\Users\darko\.gradle\caches\8.13\transforms\d590e394f5f9dfd872df7aced964aa13\transformed\core-1.10.0\AndroidManifest.xml:28:18-86
+29        android:dataExtractionRules="@xml/data_extraction_rules"
+29-->C:\Users\darko\najnovijidiagbox\diagbox_clone_app\app\src\main\AndroidManifest.xml:13:9-65
+30        android:debuggable="true"
+31        android:extractNativeLibs="false"
+32        android:fullBackupContent="@xml/backup_rules"
+32-->C:\Users\darko\najnovijidiagbox\diagbox_clone_app\app\src\main\AndroidManifest.xml:14:9-54
+33        android:icon="@mipmap/ic_launcher"
+33-->C:\Users\darko\najnovijidiagbox\diagbox_clone_app\app\src\main\AndroidManifest.xml:15:9-43
+34        android:label="@string/app_name"
+34-->C:\Users\darko\najnovijidiagbox\diagbox_clone_app\app\src\main\AndroidManifest.xml:16:9-41
+35        android:roundIcon="@mipmap/ic_launcher_round"
+35-->C:\Users\darko\najnovijidiagbox\diagbox_clone_app\app\src\main\AndroidManifest.xml:17:9-54
+36        android:supportsRtl="true"
+36-->C:\Users\darko\najnovijidiagbox\diagbox_clone_app\app\src\main\AndroidManifest.xml:18:9-35
+37        android:theme="@style/Theme.DiagBoxClone" >
+37-->C:\Users\darko\najnovijidiagbox\diagbox_clone_app\app\src\main\AndroidManifest.xml:19:9-50
+38        <activity
+38-->C:\Users\darko\najnovijidiagbox\diagbox_clone_app\app\src\main\AndroidManifest.xml:21:9-28:20
+39            android:name="com.example.diagboxclone.VehicleSelectionActivity"
+39-->C:\Users\darko\najnovijidiagbox\diagbox_clone_app\app\src\main\AndroidManifest.xml:22:13-53
+40            android:exported="true" >
+40-->C:\Users\darko\najnovijidiagbox\diagbox_clone_app\app\src\main\AndroidManifest.xml:23:13-36
+41            <intent-filter>
+41-->C:\Users\darko\najnovijidiagbox\diagbox_clone_app\app\src\main\AndroidManifest.xml:24:13-27:29
+42                <action android:name="android.intent.action.MAIN" />
+42-->C:\Users\darko\najnovijidiagbox\diagbox_clone_app\app\src\main\AndroidManifest.xml:25:17-69
+42-->C:\Users\darko\najnovijidiagbox\diagbox_clone_app\app\src\main\AndroidManifest.xml:25:25-66
+43
+44                <category android:name="android.intent.category.LAUNCHER" />
+44-->C:\Users\darko\najnovijidiagbox\diagbox_clone_app\app\src\main\AndroidManifest.xml:26:17-77
+44-->C:\Users\darko\najnovijidiagbox\diagbox_clone_app\app\src\main\AndroidManifest.xml:26:27-74
+45            </intent-filter>
+46        </activity>
+47        <activity
+47-->C:\Users\darko\najnovijidiagbox\diagbox_clone_app\app\src\main\AndroidManifest.xml:29:9-32:20
+48            android:name="com.example.diagboxclone.MainActivity"
+48-->C:\Users\darko\najnovijidiagbox\diagbox_clone_app\app\src\main\AndroidManifest.xml:30:13-41
+49            android:exported="false" >
+49-->C:\Users\darko\najnovijidiagbox\diagbox_clone_app\app\src\main\AndroidManifest.xml:31:13-37
+50        </activity>
+51
+52        <provider
+52-->[androidx.emoji2:emoji2:1.2.0] C:\Users\darko\.gradle\caches\8.13\transforms\edea989cb6ac03b7a7b256aaa53b67fa\transformed\emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+53            android:name="androidx.startup.InitializationProvider"
+53-->[androidx.emoji2:emoji2:1.2.0] C:\Users\darko\.gradle\caches\8.13\transforms\edea989cb6ac03b7a7b256aaa53b67fa\transformed\emoji2-1.2.0\AndroidManifest.xml:25:13-67
+54            android:authorities="com.example.diagboxclone.androidx-startup"
+54-->[androidx.emoji2:emoji2:1.2.0] C:\Users\darko\.gradle\caches\8.13\transforms\edea989cb6ac03b7a7b256aaa53b67fa\transformed\emoji2-1.2.0\AndroidManifest.xml:26:13-68
+55            android:exported="false" >
+55-->[androidx.emoji2:emoji2:1.2.0] C:\Users\darko\.gradle\caches\8.13\transforms\edea989cb6ac03b7a7b256aaa53b67fa\transformed\emoji2-1.2.0\AndroidManifest.xml:27:13-37
+56            <meta-data
+56-->[androidx.emoji2:emoji2:1.2.0] C:\Users\darko\.gradle\caches\8.13\transforms\edea989cb6ac03b7a7b256aaa53b67fa\transformed\emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+57                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+57-->[androidx.emoji2:emoji2:1.2.0] C:\Users\darko\.gradle\caches\8.13\transforms\edea989cb6ac03b7a7b256aaa53b67fa\transformed\emoji2-1.2.0\AndroidManifest.xml:30:17-75
+58                android:value="androidx.startup" />
+58-->[androidx.emoji2:emoji2:1.2.0] C:\Users\darko\.gradle\caches\8.13\transforms\edea989cb6ac03b7a7b256aaa53b67fa\transformed\emoji2-1.2.0\AndroidManifest.xml:31:17-49
+59            <meta-data
+59-->[androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\darko\.gradle\caches\8.13\transforms\e49ebb334c37930f4c1eb05f3def383b\transformed\lifecycle-process-2.4.1\AndroidManifest.xml:31:13-33:52
+60                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+60-->[androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\darko\.gradle\caches\8.13\transforms\e49ebb334c37930f4c1eb05f3def383b\transformed\lifecycle-process-2.4.1\AndroidManifest.xml:32:17-78
+61                android:value="androidx.startup" />
+61-->[androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\darko\.gradle\caches\8.13\transforms\e49ebb334c37930f4c1eb05f3def383b\transformed\lifecycle-process-2.4.1\AndroidManifest.xml:33:17-49
+62        </provider>
+63    </application>
+64
+65</manifest>

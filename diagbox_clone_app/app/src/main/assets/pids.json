@@ -1,0 +1,667 @@
+[
+  {
+    "id": "0472",
+    "name": "ConsommationMinimale",
+    "source": "Recherche_Data.xml:ConsommationMinimale"
+  },
+  {
+    "id": "0655",
+    "name": "ConsommationMinimale",
+    "source": "Recherche_Data.xml:ConsommationMinimale"
+  },
+  {
+    "id": "0945",
+    "name": "ConsommationNominale",
+    "source": "Recherche_Data.xml:ConsommationNominale"
+  },
+  {
+    "id": "0330",
+    "name": "ConsommationMinimale",
+    "source": "Recherche_Data.xml:ConsommationMinimale"
+  },
+  {
+    "id": "0659",
+    "name": "ConsommationNominale",
+    "source": "Recherche_Data.xml:ConsommationNominale"
+  },
+  {
+    "id": "0387",
+    "name": "ConsommationMinimale",
+    "source": "Recherche_Data.xml:ConsommationMinimale"
+  },
+  {
+    "id": "0775",
+    "name": "ConsommationNominale",
+    "source": "Recherche_Data.xml:ConsommationNominale"
+  },
+  {
+    "id": "0377",
+    "name": "ConsommationMinimale",
+    "source": "Recherche_Data.xml:ConsommationMinimale"
+  },
+  {
+    "id": "0755",
+    "name": "ConsommationNominale",
+    "source": "Recherche_Data.xml:ConsommationNominale"
+  },
+  {
+    "id": "0426",
+    "name": "ConsommationMinimale",
+    "source": "Recherche_Data.xml:ConsommationMinimale"
+  },
+  {
+    "id": "0853",
+    "name": "ConsommationNominale",
+    "source": "Recherche_Data.xml:ConsommationNominale"
+  },
+  {
+    "id": "0511",
+    "name": "ConsommationMinimale",
+    "source": "Recherche_Data.xml:ConsommationMinimale"
+  },
+  {
+    "id": "0423",
+    "name": "ConsommationMinimale",
+    "source": "Recherche_Data.xml:ConsommationMinimale"
+  },
+  {
+    "id": "0847",
+    "name": "ConsommationNominale",
+    "source": "Recherche_Data.xml:ConsommationNominale"
+  },
+  {
+    "id": "0388",
+    "name": "ConsommationMinimale",
+    "source": "Recherche_Data.xml:ConsommationMinimale"
+  },
+  {
+    "id": "0776",
+    "name": "ConsommationNominale",
+    "source": "Recherche_Data.xml:ConsommationNominale"
+  },
+  {
+    "id": "0321",
+    "name": "ConsommationMinimale",
+    "source": "Recherche_Data.xml:ConsommationMinimale"
+  },
+  {
+    "id": "0642",
+    "name": "ConsommationNominale",
+    "source": "Recherche_Data.xml:ConsommationNominale"
+  },
+  {
+    "id": "0332",
+    "name": "ConsommationMinimale",
+    "source": "Recherche_Data.xml:ConsommationMinimale"
+  },
+  {
+    "id": "0665",
+    "name": "ConsommationNominale",
+    "source": "Recherche_Data.xml:ConsommationNominale"
+  },
+  {
+    "id": "0495",
+    "name": "ConsommationMinimale",
+    "source": "Recherche_Data.xml:ConsommationMinimale"
+  },
+  {
+    "id": "0991",
+    "name": "ConsommationNominale",
+    "source": "Recherche_Data.xml:ConsommationNominale"
+  },
+  {
+    "id": "0465",
+    "name": "ConsommationMinimale",
+    "source": "Recherche_Data.xml:ConsommationMinimale"
+  },
+  {
+    "id": "0930",
+    "name": "ConsommationNominale",
+    "source": "Recherche_Data.xml:ConsommationNominale"
+  },
+  {
+    "id": "0763",
+    "name": "Coefficient_Volume",
+    "source": "Recherche_Data.xml:Coefficient_Volume"
+  },
+  {
+    "id": "0695",
+    "name": "ConsommationMinimale",
+    "source": "Recherche_Data.xml:ConsommationMinimale"
+  },
+  {
+    "id": "0572",
+    "name": "ConsommationMinimale",
+    "source": "Recherche_Data.xml:ConsommationMinimale"
+  },
+  {
+    "id": "0595",
+    "name": "ConsommationMinimale",
+    "source": "Recherche_Data.xml:ConsommationMinimale"
+  },
+  {
+    "id": "0413",
+    "name": "ConsommationMinimale",
+    "source": "Recherche_Data.xml:ConsommationMinimale"
+  },
+  {
+    "id": "0826",
+    "name": "ConsommationNominale",
+    "source": "Recherche_Data.xml:ConsommationNominale"
+  },
+  {
+    "id": "0656",
+    "name": "ConsommationMinimale",
+    "source": "Recherche_Data.xml:ConsommationMinimale"
+  },
+  {
+    "id": "0712",
+    "name": "ConsommationMinimale",
+    "source": "Recherche_Data.xml:ConsommationMinimale"
+  },
+  {
+    "id": "0152",
+    "name": "ConsommationMinimale",
+    "source": "Recherche_Data.xml:ConsommationMinimale"
+  },
+  {
+    "id": "0305",
+    "name": "ConsommationNominale",
+    "source": "Recherche_Data.xml:ConsommationNominale"
+  },
+  {
+    "id": "0417",
+    "name": "ConsommationMinimale",
+    "source": "Recherche_Data.xml:ConsommationMinimale"
+  },
+  {
+    "id": "0834",
+    "name": "ConsommationNominale",
+    "source": "Recherche_Data.xml:ConsommationNominale"
+  },
+  {
+    "id": "0518",
+    "name": "ConsommationMinimale",
+    "source": "Recherche_Data.xml:ConsommationMinimale"
+  },
+  {
+    "id": "0458",
+    "name": "ConsommationMinimale",
+    "source": "Recherche_Data.xml:ConsommationMinimale"
+  },
+  {
+    "id": "0915",
+    "name": "ConsommationNominale",
+    "source": "Recherche_Data.xml:ConsommationNominale"
+  },
+  {
+    "id": "0561",
+    "name": "ConsommationMinimale",
+    "source": "Recherche_Data.xml:ConsommationMinimale"
+  },
+  {
+    "id": "0399",
+    "name": "ConsommationMinimale",
+    "source": "Recherche_Data.xml:ConsommationMinimale"
+  },
+  {
+    "id": "0799",
+    "name": "ConsommationNominale",
+    "source": "Recherche_Data.xml:ConsommationNominale"
+  },
+  {
+    "id": "0386",
+    "name": "ConsommationMinimale",
+    "source": "Recherche_Data.xml:ConsommationMinimale"
+  },
+  {
+    "id": "0773",
+    "name": "ConsommationNominale",
+    "source": "Recherche_Data.xml:ConsommationNominale"
+  },
+  {
+    "id": "0457",
+    "name": "ConsommationMinimale",
+    "source": "Recherche_Data.xml:ConsommationMinimale"
+  },
+  {
+    "id": "0479",
+    "name": "ConsommationMinimale",
+    "source": "Recherche_Data.xml:ConsommationMinimale"
+  },
+  {
+    "id": "0959",
+    "name": "ConsommationNominale",
+    "source": "Recherche_Data.xml:ConsommationNominale"
+  },
+  {
+    "id": "0454",
+    "name": "ConsommationMinimale",
+    "source": "Recherche_Data.xml:ConsommationMinimale"
+  },
+  {
+    "id": "0909",
+    "name": "ConsommationNominale",
+    "source": "Recherche_Data.xml:ConsommationNominale"
+  },
+  {
+    "id": "0349",
+    "name": "ConsommationMinimale",
+    "source": "Recherche_Data.xml:ConsommationMinimale"
+  },
+  {
+    "id": "0698",
+    "name": "ConsommationNominale",
+    "source": "Recherche_Data.xml:ConsommationNominale"
+  },
+  {
+    "id": "0623",
+    "name": "ConsommationMinimale",
+    "source": "Recherche_Data.xml:ConsommationMinimale"
+  },
+  {
+    "id": "0443",
+    "name": "ConsommationMinimale",
+    "source": "Recherche_Data.xml:ConsommationMinimale"
+  },
+  {
+    "id": "0887",
+    "name": "ConsommationNominale",
+    "source": "Recherche_Data.xml:ConsommationNominale"
+  },
+  {
+    "id": "0338",
+    "name": "ConsommationMinimale",
+    "source": "Recherche_Data.xml:ConsommationMinimale"
+  },
+  {
+    "id": "0504",
+    "name": "ConsommationMinimale",
+    "source": "Recherche_Data.xml:ConsommationMinimale"
+  },
+  {
+    "id": "0449",
+    "name": "ConsommationMinimale",
+    "source": "Recherche_Data.xml:ConsommationMinimale"
+  },
+  {
+    "id": "0899",
+    "name": "ConsommationNominale",
+    "source": "Recherche_Data.xml:ConsommationNominale"
+  },
+  {
+    "id": "0407",
+    "name": "ConsommationMinimale",
+    "source": "Recherche_Data.xml:ConsommationMinimale"
+  },
+  {
+    "id": "0815",
+    "name": "ConsommationNominale",
+    "source": "Recherche_Data.xml:ConsommationNominale"
+  },
+  {
+    "id": "0852",
+    "name": "ConsommationNominale",
+    "source": "Recherche_Data.xml:ConsommationNominale"
+  },
+  {
+    "id": "0439",
+    "name": "ConsommationMinimale",
+    "source": "Recherche_Data.xml:ConsommationMinimale"
+  },
+  {
+    "id": "0878",
+    "name": "ConsommationNominale",
+    "source": "Recherche_Data.xml:ConsommationNominale"
+  },
+  {
+    "id": "0466",
+    "name": "ConsommationMinimale",
+    "source": "Recherche_Data.xml:ConsommationMinimale"
+  },
+  {
+    "id": "0933",
+    "name": "ConsommationNominale",
+    "source": "Recherche_Data.xml:ConsommationNominale"
+  },
+  {
+    "id": "0464",
+    "name": "ConsommationMinimale",
+    "source": "Recherche_Data.xml:ConsommationMinimale"
+  },
+  {
+    "id": "0446",
+    "name": "ConsommationMinimale",
+    "source": "Recherche_Data.xml:ConsommationMinimale"
+  },
+  {
+    "id": "0892",
+    "name": "ConsommationNominale",
+    "source": "Recherche_Data.xml:ConsommationNominale"
+  },
+  {
+    "id": "0741",
+    "name": "ConsommationMinimale",
+    "source": "Recherche_Data.xml:ConsommationMinimale"
+  },
+  {
+    "id": "0260",
+    "name": "ConsommationNominale",
+    "source": "Recherche_Data.xml:ConsommationNominale"
+  },
+  {
+    "id": "0507",
+    "name": "ConsommationMinimale",
+    "source": "Recherche_Data.xml:ConsommationMinimale"
+  },
+  {
+    "id": "0897",
+    "name": "ConsommationNominale",
+    "source": "Recherche_Data.xml:ConsommationNominale"
+  },
+  {
+    "id": "0577",
+    "name": "ConsommationMinimale",
+    "source": "Recherche_Data.xml:ConsommationMinimale"
+  },
+  {
+    "id": "0536",
+    "name": "ConsommationMinimale",
+    "source": "Recherche_Data.xml:ConsommationMinimale"
+  },
+  {
+    "id": "0579",
+    "name": "ConsommationMinimale",
+    "source": "Recherche_Data.xml:ConsommationMinimale"
+  },
+  {
+    "id": "0869",
+    "name": "ConsommationMinimale",
+    "source": "Recherche_Data.xml:ConsommationMinimale"
+  },
+  {
+    "id": "0543",
+    "name": "ConsommationMinimale",
+    "source": "Recherche_Data.xml:ConsommationMinimale"
+  },
+  {
+    "id": "0537",
+    "name": "ConsommationMinimale",
+    "source": "Recherche_Data.xml:ConsommationMinimale"
+  },
+  {
+    "id": "0532",
+    "name": "ConsommationMinimale",
+    "source": "Recherche_Data.xml:ConsommationMinimale"
+  },
+  {
+    "id": "0609",
+    "name": "ConsommationMinimale",
+    "source": "Recherche_Data.xml:ConsommationMinimale"
+  },
+  {
+    "id": "0570",
+    "name": "ConsommationMinimale",
+    "source": "Recherche_Data.xml:ConsommationMinimale"
+  },
+  {
+    "id": "0474",
+    "name": "ConsommationMinimale",
+    "source": "Recherche_Data.xml:ConsommationMinimale"
+  },
+  {
+    "id": "0949",
+    "name": "ConsommationNominale",
+    "source": "Recherche_Data.xml:ConsommationNominale"
+  },
+  {
+    "id": "0854",
+    "name": "ConsommationNominale",
+    "source": "Recherche_Data.xml:ConsommationNominale"
+  },
+  {
+    "id": "0448",
+    "name": "ConsommationMinimale",
+    "source": "Recherche_Data.xml:ConsommationMinimale"
+  },
+  {
+    "id": "0412",
+    "name": "ConsommationMinimale",
+    "source": "Recherche_Data.xml:ConsommationMinimale"
+  },
+  {
+    "id": "0825",
+    "name": "ConsommationNominale",
+    "source": "Recherche_Data.xml:ConsommationNominale"
+  },
+  {
+    "id": "0432",
+    "name": "ConsommationMinimale",
+    "source": "Recherche_Data.xml:ConsommationMinimale"
+  },
+  {
+    "id": "0866",
+    "name": "ConsommationNominale",
+    "source": "Recherche_Data.xml:ConsommationNominale"
+  },
+  {
+    "id": "0865",
+    "name": "ConsommationNominale",
+    "source": "Recherche_Data.xml:ConsommationNominale"
+  },
+  {
+    "id": "0456",
+    "name": "ConsommationMinimale",
+    "source": "Recherche_Data.xml:ConsommationMinimale"
+  },
+  {
+    "id": "0913",
+    "name": "ConsommationNominale",
+    "source": "Recherche_Data.xml:ConsommationNominale"
+  },
+  {
+    "id": "0928",
+    "name": "ConsommationNominale",
+    "source": "Recherche_Data.xml:ConsommationNominale"
+  },
+  {
+    "id": "0534",
+    "name": "ConsommationMinimale",
+    "source": "Recherche_Data.xml:ConsommationMinimale"
+  },
+  {
+    "id": "0114",
+    "name": "ConsommationMinimale",
+    "source": "Recherche_Data.xml:ConsommationMinimale"
+  },
+  {
+    "id": "0228",
+    "name": "ConsommationNominale",
+    "source": "Recherche_Data.xml:ConsommationNominale"
+  },
+  {
+    "id": "0541",
+    "name": "ConsommationMinimale",
+    "source": "Recherche_Data.xml:ConsommationMinimale"
+  },
+  {
+    "id": "0503",
+    "name": "ConsommationMinimale",
+    "source": "Recherche_Data.xml:ConsommationMinimale"
+  },
+  {
+    "id": "0699",
+    "name": "ConsommationNominale",
+    "source": "Recherche_Data.xml:ConsommationNominale"
+  },
+  {
+    "id": "0823",
+    "name": "ConsommationMinimale",
+    "source": "Recherche_Data.xml:ConsommationMinimale"
+  },
+  {
+    "id": "0435",
+    "name": "ConsommationMinimale",
+    "source": "Recherche_Data.xml:ConsommationMinimale"
+  },
+  {
+    "id": "0491",
+    "name": "ConsommationMinimale",
+    "source": "Recherche_Data.xml:ConsommationMinimale"
+  },
+  {
+    "id": "0983",
+    "name": "ConsommationNominale",
+    "source": "Recherche_Data.xml:ConsommationNominale"
+  },
+  {
+    "id": "0357",
+    "name": "ConsommationMinimale",
+    "source": "Recherche_Data.xml:ConsommationMinimale"
+  },
+  {
+    "id": "0247",
+    "name": "ConsommationMinimale",
+    "source": "Recherche_Data.xml:ConsommationMinimale"
+  },
+  {
+    "id": "0714",
+    "name": "ConsommationNominale",
+    "source": "Recherche_Data.xml:ConsommationNominale"
+  },
+  {
+    "id": "0356",
+    "name": "ConsommationMinimale",
+    "source": "Recherche_Data.xml:ConsommationMinimale"
+  },
+  {
+    "id": "0711",
+    "name": "ConsommationNominale",
+    "source": "Recherche_Data.xml:ConsommationNominale"
+  },
+  {
+    "id": "0314",
+    "name": "ConsommationMinimale",
+    "source": "Recherche_Data.xml:ConsommationMinimale"
+  },
+  {
+    "id": "0627",
+    "name": "ConsommationNominale",
+    "source": "Recherche_Data.xml:ConsommationNominale"
+  },
+  {
+    "id": "0326",
+    "name": "ConsommationMinimale",
+    "source": "Recherche_Data.xml:ConsommationMinimale"
+  },
+  {
+    "id": "0652",
+    "name": "ConsommationNominale",
+    "source": "Recherche_Data.xml:ConsommationNominale"
+  },
+  {
+    "id": "0392",
+    "name": "ConsommationMinimale",
+    "source": "Recherche_Data.xml:ConsommationMinimale"
+  },
+  {
+    "id": "0786",
+    "name": "ConsommationNominale",
+    "source": "Recherche_Data.xml:ConsommationNominale"
+  },
+  {
+    "id": "0778",
+    "name": "ConsommationMinimale",
+    "source": "Recherche_Data.xml:ConsommationMinimale"
+  },
+  {
+    "id": "0391",
+    "name": "ConsommationMinimale",
+    "source": "Recherche_Data.xml:ConsommationMinimale"
+  },
+  {
+    "id": "0782",
+    "name": "ConsommationNominale",
+    "source": "Recherche_Data.xml:ConsommationNominale"
+  },
+  {
+    "id": "0422",
+    "name": "ConsommationMinimale",
+    "source": "Recherche_Data.xml:ConsommationMinimale"
+  },
+  {
+    "id": "0845",
+    "name": "ConsommationNominale",
+    "source": "Recherche_Data.xml:ConsommationNominale"
+  },
+  {
+    "id": "0490",
+    "name": "ConsommationMinimale",
+    "source": "Recherche_Data.xml:ConsommationMinimale"
+  },
+  {
+    "id": "0981",
+    "name": "ConsommationNominale",
+    "source": "Recherche_Data.xml:ConsommationNominale"
+  },
+  {
+    "id": "0463",
+    "name": "ConsommationMinimale",
+    "source": "Recherche_Data.xml:ConsommationMinimale"
+  },
+  {
+    "id": "0827",
+    "name": "ConsommationNominale",
+    "source": "Recherche_Data.xml:ConsommationNominale"
+  },
+  {
+    "id": "0999",
+    "name": "ConsommationNominale",
+    "source": "Recherche_Data.xml:ConsommationNominale"
+  },
+  {
+    "id": "0525",
+    "name": "ConsommationMinimale",
+    "source": "Recherche_Data.xml:ConsommationMinimale"
+  },
+  {
+    "id": "0227",
+    "name": "ServiceUnitLectMasse",
+    "source": "Recherche_Data.xml:ServiceUnitLectMasse"
+  },
+  {
+    "id": "027E",
+    "name": "ServiceUnitLectVolume",
+    "source": "Recherche_Data.xml:ServiceUnitLectVolume"
+  },
+  {
+    "id": "02E7",
+    "name": "ServiceUnitLectVolume",
+    "source": "Recherche_Data.xml:ServiceUnitLectVolume"
+  },
+  {
+    "id": "0350",
+    "name": "ConsommationMinimale",
+    "source": "Recherche_Data.xml:ConsommationMinimale"
+  },
+  {
+    "id": "0701",
+    "name": "ConsommationNominale",
+    "source": "Recherche_Data.xml:ConsommationNominale"
+  },
+  {
+    "id": "0709",
+    "name": "ConsommationMinimale",
+    "source": "Recherche_Data.xml:ConsommationMinimale"
+  },
+  {
+    "id": "0768",
+    "name": "ConsommationMinimale",
+    "source": "Recherche_Data.xml:ConsommationMinimale"
+  },
+  {
+    "id": "0739",
+    "name": "ConsommationMinimale",
+    "source": "Recherche_Data.xml:ConsommationMinimale"
+  }
+]
